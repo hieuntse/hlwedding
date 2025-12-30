@@ -222,7 +222,7 @@ class LoveStorySection extends StatelessComponent {
                 ScrollAnimated(
                   direction: AnimationDirection.right,
                   child: FlexPhoto(
-                    imageUrl: 'images/gallery-12.webp',
+                    imageUrl: 'images/gallery-20.webp',
                     aspectRatio: '174/249',
                   ),
                 ),
@@ -240,7 +240,7 @@ class LoveStorySection extends StatelessComponent {
                 ScrollAnimated(
                   direction: AnimationDirection.left,
                   child: FlexPhoto(
-                    imageUrl: 'images/gallery-13.webp',
+                    imageUrl: 'images/gallery-21.webp',
                     aspectRatio: '171/245',
                   ),
                 ),
@@ -270,7 +270,7 @@ class LoveStorySection extends StatelessComponent {
                 ScrollAnimated(
                   direction: AnimationDirection.right,
                   child: FlexPhoto(
-                    imageUrl: 'images/gallery-14.webp',
+                    imageUrl: 'images/gallery-22.webp',
                     aspectRatio: '174/249',
                   ),
                 ),
@@ -288,7 +288,7 @@ class LoveStorySection extends StatelessComponent {
                 ScrollAnimated(
                   direction: AnimationDirection.left,
                   child: FlexPhoto(
-                    imageUrl: 'images/gallery-15.webp',
+                    imageUrl: 'images/gallery-23.webp',
                     aspectRatio: '171/245',
                   ),
                 ),
@@ -393,6 +393,101 @@ class LoveStorySection extends StatelessComponent {
             dateText: '29.11.2025 | Gia đình 2 bên gặp mặt, tổ chức dạm ngõ cho chúng mình!',
             align: TextAlign.center,
           ),
+        ),
+        div(
+          styles: Styles(
+            position: Position.relative(),
+            width: Unit.percent(100),
+            padding: Padding.only(
+              bottom: Unit.percent(77.92), // 300/385 = 77.92%
+            ),
+          ),
+          [
+            div(
+              styles: Styles(
+                position: Position.absolute(
+                  top: Unit.pixels(0),
+                  left: Unit.pixels(16),
+                ),
+                width: Unit.percent(45.2),
+              ),
+              [
+                ScrollAnimated(
+                  direction: AnimationDirection.right,
+                  child: FlexPhoto(
+                    imageUrl: 'images/gallery-24.webp',
+                    aspectRatio: '3/4',
+                  ),
+                ),
+              ],
+            ),
+            div(
+              styles: Styles(
+                position: Position.absolute(
+                  top: Unit.pixels(50),
+                  right: Unit.pixels(16),
+                ),
+                width: Unit.percent(44.4),
+              ),
+              [
+                ScrollAnimated(
+                  direction: AnimationDirection.left,
+                  child: FlexPhoto(
+                    imageUrl: 'images/gallery-25.webp',
+                    aspectRatio: '3/2',
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+
+        div(
+          styles: Styles(
+            position: Position.relative(),
+            width: Unit.percent(100),
+            padding: Padding.only(
+              bottom: Unit.percent(62.34), // 240/385 = 62.34%
+            ),
+          ),
+          [
+            div(
+              styles: Styles(
+                position: Position.absolute(
+                  top: Unit.pixels(-60),
+                  left: Unit.pixels(16),
+                ),
+                width: Unit.percent(45.2),
+              ),
+              [
+                ScrollAnimated(
+                  direction: AnimationDirection.right,
+                  child: FlexPhoto(
+                    imageUrl: 'images/gallery-26.webp',
+                    aspectRatio: '3/2',
+                  ),
+                ),
+              ],
+            ),
+            div(
+              styles: Styles(
+                position: Position.absolute(
+                  top: Unit.pixels(-12),
+                  right: Unit.pixels(16),
+                ),
+                width: Unit.percent(44.4),
+              ),
+              [
+                ScrollAnimated(
+                  direction: AnimationDirection.left,
+                  child: FlexPhoto(
+                    imageUrl: 'images/gallery-27.webp',
+                    aspectRatio: '3/2',
+                  ),
+                ),
+              ],
+            ),
+          ],
         ),
 
         ScrollAnimated(
