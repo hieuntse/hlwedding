@@ -72,43 +72,43 @@ class Toolbar extends StatelessComponent {
               ],
             ),
 
-            div(
-              styles: Styles(display: Display.flex, gap: Gap.all(Unit.pixels(12))),
-              [
-                div(
-                  events: {
-                    'click': (event) {
-                      // Dispatch custom event to show gift popup
-                      web.window.dispatchEvent(web.CustomEvent('show-gift-popup'));
-                    },
-                  },
-                  styles: Styles(
-                    width: Unit.pixels(35),
-                    height: Unit.pixels(35),
-                    cursor: Cursor.pointer,
-                    backgroundImage: ImageStyle.url('images/ic-gift-box.png'),
-                    backgroundRepeat: BackgroundRepeat.noRepeat,
-                    backgroundSize: BackgroundSize.contain,
-                    raw: {
-                      'animation': 'bounceGift 6s ease infinite',
-                      '-webkit-animation': 'bounceGift 6s ease infinite',
-                    },
-                  ),
-                  [],
-                ),
-                // div(
-                //   styles: Styles(
-                //     width: Unit.pixels(35),
-                //     height: Unit.pixels(35),
-                //     cursor: Cursor.pointer,
-                //     backgroundImage: ImageStyle.url('images/ic-like.png'),
-                //     backgroundRepeat: BackgroundRepeat.noRepeat,
-                //     backgroundSize: BackgroundSize.contain,
-                //   ),
-                //   [],
-                // ),
-              ],
-            ),
+            // div(
+            //   styles: Styles(display: Display.flex, gap: Gap.all(Unit.pixels(12))),
+            //   [
+            //     div(
+            //       events: {
+            //         'click': (event) {
+            //           // Dispatch custom event to show gift popup
+            //           web.window.dispatchEvent(web.CustomEvent('show-gift-popup'));
+            //         },
+            //       },
+            //       styles: Styles(
+            //         width: Unit.pixels(35),
+            //         height: Unit.pixels(35),
+            //         cursor: Cursor.pointer,
+            //         backgroundImage: ImageStyle.url('images/ic-gift-box.png'),
+            //         backgroundRepeat: BackgroundRepeat.noRepeat,
+            //         backgroundSize: BackgroundSize.contain,
+            //         raw: {
+            //           'animation': 'bounceGift 6s ease infinite',
+            //           '-webkit-animation': 'bounceGift 6s ease infinite',
+            //         },
+            //       ),
+            //       [],
+            //     ),
+            //     // div(
+            //     //   styles: Styles(
+            //     //     width: Unit.pixels(35),
+            //     //     height: Unit.pixels(35),
+            //     //     cursor: Cursor.pointer,
+            //     //     backgroundImage: ImageStyle.url('images/ic-like.png'),
+            //     //     backgroundRepeat: BackgroundRepeat.noRepeat,
+            //     //     backgroundSize: BackgroundSize.contain,
+            //     //   ),
+            //     //   [],
+            //     // ),
+            //   ],
+            // ),
           ],
         ),
       ],

@@ -173,7 +173,7 @@ class LoveStorySection extends StatelessComponent {
         ScrollAnimated(
           direction: AnimationDirection.left,
           child: FlexDateHeader(
-            dateText: '2024 | Chúng mình bên nhau',
+            dateText: 'Chúng mình bên nhau',
             align: TextAlign.right,
           ),
         ),
@@ -185,13 +185,19 @@ class LoveStorySection extends StatelessComponent {
                 padding: Padding.symmetric(horizontal: Unit.pixels(16)),
               ),
               [
-                p([text('Chuyến đi đầu tiên không có đích đến, ')]),
-                p([text('vậy mà ta lại tìm thấy tình yêu. ')]),
-                p([text('Em chụp phong cảnh, khen trời thu đẹp, ')]),
-                p([text('anh chụp em, nói muốn lưu giữ điều tuyệt vời. ')]),
-                p([text('Gió lướt qua núi đồi, mang theo niềm vui, ')]),
-                p([text('tình yêu đến, chẳng sớm, chẳng muộn, ')]),
-                p([text('vừa vặn dành cho chúng mình...')]),
+                p([text('Để bước chân vào hành trình mới này,')]),
+                p([text('chúng mình đã đi qua một khoảng thời gian tìm hiểu, ')]),
+                p([text('qua vài chuyến đi chung, vài lần dừng chân bên nhau. ')]),
+                br(),
+                p([text('Em dạy anh cách chậm lại để cảm nhận, ')]),
+                p([text('anh dạy em cách tin tưởng và sẻ chia,')]),
+                p([text('mang lại cảm giác an toàn cho em.')]),
+                br(),
+                p([text('Không ồn ào, không vội vã, ')]),
+                p([text('chỉ là từng ngày trôi qua, ')]),
+                p([text('chúng mình nhận ra, ')]),
+                p([text('mình đã trở thành một phần trong cuộc sống')]),
+                p([text('của nhau.')]),
               ],
             ),
             fontSize: 14,
@@ -312,18 +318,22 @@ class LoveStorySection extends StatelessComponent {
                 padding: Padding.symmetric(horizontal: Unit.pixels(16)),
               ),
               [
-                text('Em từng nghĩ, '),
-                div([text('cầu hôn có lẽ là điều lãng mạn nhất trong những ngày bình dị. ')]),
-                div([text('Bên bờ sông Hàn, nơi hai đứa từng học tập, sinh sống, ')]),
-                div([text('khoảnh khắc anh cầm bó hoa tiến về phía em, ')]),
+                div([text('Có những khoảnh khắc, ')]),
+                div([text('chỉ diễn ra một lần trong đời, ')]),
+                div([text('Anh chọn view bên bờ sông Hàn, ')]),
+                div([text('tại một không gian đủ thơ mộng và riêng tư.')]),
+                br(),
+                br(),
+                div([text('Anh lặng nhìn em thật lâu, lòng muốn nói một lời')]),
+                div([text('Mà dũng khí trong anh hôm nay sao xa vời vợi')]),
+                div([text('Chờ thêm vài giây nữa thôi,')]),
+                div([text('lòng cũng thấy bồi hồi.')]),
+                br(),
+                div([text('Khoảnh khắc ')]),
+                div([text('anh cầm bó hoa tiến về phía em, ')]),
                 div([text('em chưa bao giờ cảm thấy hạnh phúc đến vậy. ')]),
-                div([text('Chúng mình lặng lẽ đón gió biển, ')]),
-                div([text('anh nhìn em bằng ánh mắt dịu dàng. ')]),
-                div([text('Có lẽ, đây chính là tình yêu. ')]),
-                div([text('Trong tình yêu, ')]),
-                div([text('mọi vết thương rồi sẽ lành, mọi nỗi buồn cũng sẽ qua. ')]),
-                div([text('Chỉ cần mở lòng, trên hành trình yêu thương, ')]),
-                div([text('cùng anh đón ánh mặt trời.')]),
+                div([text('Và ngày hạnh phúc nhất cuộc đời em, chính là ngày hôm nay')]),
+                br(),
               ],
             ),
             fontSize: 14,
@@ -394,98 +404,96 @@ class LoveStorySection extends StatelessComponent {
             align: TextAlign.center,
           ),
         ),
+
         div(
           styles: Styles(
-            position: Position.relative(),
-            width: Unit.percent(100),
-            padding: Padding.only(
-              bottom: Unit.percent(77.92), // 300/385 = 77.92%
+            padding: Padding.symmetric(
+              horizontal: Unit.pixels(16),
             ),
           ),
           [
             div(
               styles: Styles(
-                position: Position.absolute(
-                  top: Unit.pixels(0),
-                  left: Unit.pixels(16),
-                ),
-                width: Unit.percent(45.2),
+                display: Display.flex,
+                width: Unit.percent(100),
               ),
               [
-                ScrollAnimated(
-                  direction: AnimationDirection.right,
-                  child: FlexPhoto(
-                    imageUrl: 'images/gallery-24.webp',
-                    aspectRatio: '3/4',
+                /// LEFT – 24
+                div(
+                  styles: Styles(
+                    width: Unit.percent(76),
+                    margin: Margin.only(right: Unit.pixels(12)),
                   ),
+                  [
+                    ScrollAnimated(
+                      direction: AnimationDirection.right,
+                      child: FlexPhoto(
+                        imageUrl: 'images/gallery-24.webp',
+                        aspectRatio: '2/3',
+                      ),
+                    ),
+                  ],
                 ),
-              ],
-            ),
-            div(
-              styles: Styles(
-                position: Position.absolute(
-                  top: Unit.pixels(50),
-                  right: Unit.pixels(16),
-                ),
-                width: Unit.percent(44.4),
-              ),
-              [
-                ScrollAnimated(
-                  direction: AnimationDirection.left,
-                  child: FlexPhoto(
-                    imageUrl: 'images/gallery-25.webp',
-                    aspectRatio: '3/2',
+
+                /// RIGHT – 25 & 27
+                div(
+                  styles: Styles(
+                    display: Display.flex,
+                    width: Unit.percent(52),
+                    flexDirection: FlexDirection.column,
                   ),
+                  [
+                    ScrollAnimated(
+                      direction: AnimationDirection.left,
+                      child: FlexPhoto(
+                        imageUrl: 'images/gallery-25.webp',
+                        aspectRatio: '3/2',
+                      ),
+                    ),
+                    div(
+                      styles: Styles(
+                        margin: Margin.only(top: Unit.pixels(13)),
+                      ),
+                      [
+                        ScrollAnimated(
+                          direction: AnimationDirection.left,
+                          child: FlexPhoto(
+                            imageUrl: 'images/gallery-29.webp',
+                            aspectRatio: '3/2',
+                          ),
+                        ),
+                      ],
+                    ),
+                    div(
+                      styles: Styles(
+                        margin: Margin.only(top: Unit.pixels(13)),
+                      ),
+                      [
+                        ScrollAnimated(
+                          direction: AnimationDirection.left,
+                          child: FlexPhoto(
+                            imageUrl: 'images/gallery-27.webp',
+                            aspectRatio: '3/2',
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
                 ),
               ],
             ),
           ],
         ),
 
+        /// ===== IMAGE 26 – FULL WIDTH =====
         div(
-          styles: Styles(
-            position: Position.relative(),
-            width: Unit.percent(100),
-            padding: Padding.only(
-              bottom: Unit.percent(62.34), // 240/385 = 62.34%
-            ),
-          ),
           [
-            div(
-              styles: Styles(
-                position: Position.absolute(
-                  top: Unit.pixels(-60),
-                  left: Unit.pixels(16),
-                ),
-                width: Unit.percent(45.2),
+            ScrollAnimated(
+              direction: AnimationDirection.up,
+              child: FlexPhoto(
+                imageUrl: 'images/gallery-26.webp',
+                aspectRatio: '3/2',
               ),
-              [
-                ScrollAnimated(
-                  direction: AnimationDirection.right,
-                  child: FlexPhoto(
-                    imageUrl: 'images/gallery-26.webp',
-                    aspectRatio: '3/2',
-                  ),
-                ),
-              ],
-            ),
-            div(
-              styles: Styles(
-                position: Position.absolute(
-                  top: Unit.pixels(-12),
-                  right: Unit.pixels(16),
-                ),
-                width: Unit.percent(44.4),
-              ),
-              [
-                ScrollAnimated(
-                  direction: AnimationDirection.left,
-                  child: FlexPhoto(
-                    imageUrl: 'images/gallery-27.webp',
-                    aspectRatio: '3/2',
-                  ),
-                ),
-              ],
             ),
           ],
         ),
@@ -493,15 +501,44 @@ class LoveStorySection extends StatelessComponent {
         ScrollAnimated(
           child: FlexText(
             content: fragment([
-              text('Anh lắng nghe câu chuyện của em, '),
-              div([text('em ghi nhớ sự dịu dàng của anh. ')]),
-              div([text('Nắm tay nhau, từ cuốn sách nhỏ bìa trắng, ')]),
-              div([text('đến những chuyến đi khắp thế gian, ')]),
-              div([text('mỗi trang đều mang sắc màu riêng. ')]),
-              div([text('Từ những ngày thơ trẻ đến khi trưởng thành, ')]),
-              div([text('trên hành trình dài của thời gian, ')]),
-              div([text('chúng mình cứ thế bên nhau, ')]),
-              div([text('thật lâu, thật lâu..')]),
+              // text('Một bước dạm ngõ, ngàn bước hạnh phúc,  '),
+              // div([text('Hai nhà nên nghĩa, tình yêu trọn vẹn. ')]),
+              // br(),
+              div([text('Ngày hôm ấy thực sự trọn vẹn, ')]),
+              div([text('vì có sự hiện điện đầy đủ ')]),
+              div([text('cùng những lời chúc phúc từ hai bên gia đình.')]),
+              div(
+                styles: Styles(
+                  margin: Margin.only(top: Unit.pixels(24)),
+                ),
+                [
+                  ScrollAnimated(
+                    direction: AnimationDirection.up,
+                    child: FlexPhoto(
+                      imageUrl: 'images/gallery-28.webp',
+                      aspectRatio: '3/2',
+                    ),
+                  ),
+                ],
+              ),
+              br(),
+              div([text('💑')]),
+              br(),
+              div([text('Chúng con vô cùng trân trọng và biết ơn ')]),
+              div([text('khi tình yêu được lắng nghe, ')]),
+              div([text('được thấu hiểu và được vun đắp ')]),
+              div([text('bằng sự đồng thuận, yêu thương.')]),
+              br(),
+              div([text('Dạm ngõ không chỉ là một nghi lễ, ')]),
+              div([text('mà là khoảnh khắc hai gia đình cùng mở lòng,')]),
+              div([text('để chúng con an tâm bước tiếp ')]),
+              div([text('trên hành trình dài phía trước.')]),
+              br(),
+              div([text('Từ giây phút ấy, chúng con hiểu rằng, ')]),
+              div([text('tình yêu này 💑 ')]),
+              div([text('không còn là của riêng hai đứa, ')]),
+              div([text('mà là sự gắn kết thiêng liêng ')]),
+              div([text('giữa hai mái ấm, hai gia đình.')]),
             ]),
             fontSize: 14,
             fontFamily: AppFonts.quicksand,

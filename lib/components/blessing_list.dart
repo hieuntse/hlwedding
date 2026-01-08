@@ -15,7 +15,7 @@ class BlessingList extends StatefulComponent {
 
 class _BlessingListState extends State<BlessingList> {
   static const int _kTickMs = 16;
-  static const double _kSpeedPixelsPerSecond = 40.0;
+  static const double _kSpeedPixelsPerSecond = 20.0;
   static const String _containerId = 'blessing-list-container';
   static const String _contentId = 'blessing-list-content';
 

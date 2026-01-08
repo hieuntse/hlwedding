@@ -123,7 +123,7 @@ class _PageContainerState extends State<_PageContainer> {
           ],
         ),
 
-        ToolbarToggleButton(),
+      //  ToolbarToggleButton(),
         BlessingList(),
         Toolbar(),
         BlessingPopupContainer(),

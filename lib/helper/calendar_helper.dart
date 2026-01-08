@@ -5,12 +5,12 @@ library;
 class CalendarData {
   final int year;
   final int month;
-  final int specialDay; // Day to show heart icon
+  final List<int> specialDays;// Day to show heart icon
 
   CalendarData({
     required this.year,
     required this.month,
-    this.specialDay = 25,
+    required this.specialDays,
   });
 
   int get daysInMonth {

@@ -36,16 +36,18 @@ class ClosingSection extends StatelessComponent {
         ScrollAnimated(
           child: FlexText(
             content: fragment([
-              text('Chúng mình chân thành mời những người thân yêu,'),
+              text('Chúng mình chân thành cảm ơn những người thân yêu,'),
               br(),
               text('những người bạn tốt nhất,'),
+              br(),
+              text('những người đồng nghiệp từ phương xa đến,'),
               br(),
               text('và những gia đình thân thiết'),
               br(),
               text('đến tham dự lễ cưới của chúng mình.'),
               br(),
               br(),
-              text('Sự hiện diện của bạn là món quà quý giá nhất! 🎁'),
+              text('Sự hiện diện của mọi người là món quà quý giá nhất! 🎁'),
             ]),
             fontSize: 15,
             fontWeight: FontWeight.w500,

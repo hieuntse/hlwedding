@@ -14,7 +14,7 @@ class CalendarSection extends StatelessComponent {
     final calendar = CalendarData(
       year: 2026,
       month: 01,
-      specialDay: 27,
+      specialDays: [27, 28],
     );
 
     return FlexSection(
@@ -24,7 +24,7 @@ class CalendarSection extends StatelessComponent {
         Spacer(height: 4),
         // Wedding Time Header
         FlexText(
-          content: text('Thời Gian Hôn Lễ | WEDDING TIME'),
+          content: text('Ngày Đặc Biệt Của Chúng Mình'),
           fontSize: 20,
           fontWeight: FontWeight.bold,
           fontFamily: AppFonts.mallong,
@@ -34,9 +34,9 @@ class CalendarSection extends StatelessComponent {
         // Date and Time
         FlexText(
           content: fragment([
-            text('Thứ Ba, 27/01/2026 | 11:00 AM'),
+            text('27 - 28/01/2026'),
             br(),
-            text('Âm Lịch: 09/12/2025'),
+            text('Ngày Chúng Mình Kết Hôn'),
           ]),
           fontSize: 15,
           fontWeight: FontWeight.bold,
@@ -93,7 +93,7 @@ class CalendarSection extends StatelessComponent {
                       calendar.daysInMonth,
                       (i) {
                         final day = i + 1;
-                        final isSpecialDay = day == calendar.specialDay;
+                        final isSpecialDay = calendar.specialDays.contains(day);
 
                         return div(
                           classes: isSpecialDay ? 'colorF' : '',

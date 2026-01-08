@@ -61,7 +61,7 @@ class _HeaderSectionState extends State<HeaderSection> {
                   text('Hi mọi ngườiii'),
                   br(),
                   FlexText(
-                    content: text('2026-01-27 11:00'),
+                    content: text('Hôm nay,'),
                     fontSize: 17,
                     fontWeight: FontWeight.w900,
                     fontFamily: AppFonts.madamGhea,
@@ -75,11 +75,24 @@ class _HeaderSectionState extends State<HeaderSection> {
                   br(),
                   text('bước vào một hành trình mới -'),
                   br(),
-                  text('nơi yêu thương được gọi tên'),
+                  text('có gia đình, người thân,'),
+                  br(),
+                  text('có bạn bè, đồng nghiệp'),
+                  br(),
+                  text('và tất cả mọi người có mặt hôm nay'),
                   br(),
                   Spacer(height: 1),
                   FlexText(
-                    content: text('là gia đình'),
+                    content: fragment(
+                      [
+                        br(),
+                        text('Sự hiện diện của tất cả mọi người '),
+                        br(),
+                        text('là niềm vinh hạnh, '),
+                        br(),
+                        text('làm nên trọn vẹn niềm hạnh phúc hôm nay. '),
+                      ],
+                    ),
                     fontSize: 15,
                     fontWeight: FontWeight.w600,
                     fontFamily: AppFonts.playfairDisplay,
@@ -159,7 +172,7 @@ class _HeaderSectionState extends State<HeaderSection> {
             ),
           ],
         ),
-        Spacer(height: 140),
+        Spacer(height: 170),
         FlexText(
           content: fragment([
             text('Trước đây, chúng mình từng nghĩ rằng,'),
@@ -173,7 +186,7 @@ class _HeaderSectionState extends State<HeaderSection> {
             text('là sự ủng hộ vô điều kiện đầy trân quý.'),
             br(),
             br(),
-            text('Chúng mình trân trọng mời bạn và người thương đến chung vui trong ngày đặc biệt này! 💍✨'),
+            text('Chúng mình cảm ơn tất cả mọi người đã đến chung vui cùng chúng mình, trong ngày đặc biệt này! 💍✨'),
           ]),
           fontSize: 13,
           fontWeight: FontWeight.w500,

@@ -16,28 +16,6 @@ class StoryIntroSection extends StatelessComponent {
       gap: 16,
       children: [
         ScrollAnimated(
-          child: FlexText(
-            content: fragment([
-              text('Tiếp theo,'),
-              FlexText(
-                content: text('là câu chuyện tình yêu của chúng mình'),
-                fontSize: 15,
-                fontWeight: FontWeight.w700,
-                fontFamily: AppFonts.playfairDisplay,
-                align: TextAlign.center,
-                color: '#443b37',
-              ),
-              text('...'),
-            ]),
-            fontSize: 14,
-            fontWeight: FontWeight.w500,
-            fontFamily: AppFonts.playfairDisplay,
-            color: '#443b37',
-            align: TextAlign.center,
-          ),
-        ),
-
-        ScrollAnimated(
           child: div(
             styles: Styles(
               position: Position.relative(),
@@ -113,6 +91,30 @@ class StoryIntroSection extends StatelessComponent {
             lineHeight: 1.5,
           ),
         ),
+        Spacer(height: 1),
+        ScrollAnimated(
+          child: FlexText(
+            content: fragment([
+              text('Hành trình,'),
+              FlexText(
+                content: text('tạo nên chuyện tình của chúng mình'),
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                fontFamily: AppFonts.playfairDisplay,
+                align: TextAlign.center,
+                color: '#443b37',
+              ),
+              text('🎥'),
+            ]),
+            fontSize: 14,
+            fontWeight: FontWeight.w500,
+            fontFamily: AppFonts.playfairDisplay,
+            color: '#443b37',
+            align: TextAlign.center,
+          ),
+        ),
+
+        Spacer(height: 1),
 
         div(
           styles: Styles(
