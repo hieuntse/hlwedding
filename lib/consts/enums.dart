@@ -7,7 +7,8 @@ enum AppFonts {
   soulNoteDisplay('Soul Note Display'),
   playfairDisplay('Playfair Display'),
   quicksand('Quicksand'),
-  sacramento('Sacramento');
+  sacramento('Sacramento'),
+  ebgaramond('Ebg Aramond');
 
   final String value;
   const AppFonts(this.value);
@@ -15,16 +16,16 @@ enum AppFonts {
 
 enum GiftRecipient {
   groom(
-    bankName: 'TPBank',
-    bankAccount: 'vuongs2trang',
-    accountName: 'Phạm Văn Vương',
-    qrCodePath: 'images/qr-vuongs2trang.png',
+    bankName: 'Vietcombank',
+    bankAccount: 'TrungHieu',
+    accountName: 'Nguyễn Trung Hiếu',
+    qrCodePath: '',
   ),
   bride(
-    bankName: 'TPBank',
-    bankAccount: 'trangs2vuong',
-    accountName: 'Nguyễn Thị Phương Trang',
-    qrCodePath: 'images/qr-trangs2vuong.png',
+    bankName: 'BIDV',
+    bankAccount: 'TrinhLuan',
+    accountName: 'Trịnh Thị Luận',
+    qrCodePath: '',
   );
 
   const GiftRecipient({

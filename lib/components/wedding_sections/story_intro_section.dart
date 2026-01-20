@@ -35,7 +35,7 @@ class StoryIntroSection extends StatelessComponent {
                 ),
                 [
                   FlexPhoto(
-                    imageUrl: 'images/gallery-3.webp',
+                    imageUrl: 'images/gallery-30.webp',
                     aspectRatio: '312/422',
                   ),
 
@@ -86,7 +86,7 @@ class StoryIntroSection extends StatelessComponent {
             ]),
             fontSize: 17,
             fontFamily: AppFonts.soulNoteDisplay,
-            fontWeight: FontWeight.w500,
+            fontWeight: FontWeight.w600,
             align: TextAlign.center,
             lineHeight: 1.5,
           ),
@@ -97,14 +97,13 @@ class StoryIntroSection extends StatelessComponent {
             content: fragment([
               text('Hành trình,'),
               FlexText(
-                content: text('tạo nên chuyện tình của chúng mình'),
+                content: text('tạo nên chuyện tình của chúng mình ❤️'),
                 fontSize: 15,
                 fontWeight: FontWeight.w700,
                 fontFamily: AppFonts.playfairDisplay,
                 align: TextAlign.center,
                 color: '#443b37',
               ),
-              text('🎥'),
             ]),
             fontSize: 14,
             fontWeight: FontWeight.w500,
@@ -170,7 +169,7 @@ class StoryIntroSection extends StatelessComponent {
             div(
               styles: Styles(
                 position: Position.absolute(
-                  bottom: Unit.pixels(0),
+                  bottom: Unit.pixels(-20),
                   left: Unit.pixels(16),
                 ),
                 // width: Unit.percent(54.5),
@@ -182,7 +181,9 @@ class StoryIntroSection extends StatelessComponent {
                       [
                         text('Giữa dòng người tấp nập,'),
                         br(),
-                        text('chúng mình gặp nhau vào mùa hè,'),
+                        text('chúng mình gặp nhau'),
+                        br(),
+                        text('vào mùa hè,'),
                         br(),
                         text('hẹn ước vào mùa xuân,'),
                         br(),
@@ -191,8 +192,8 @@ class StoryIntroSection extends StatelessComponent {
                         text('chúng mình quyết định nắm tay nhau trọn đời.'),
                       ],
                     ),
-                    fontSize: 15,
-                    fontFamily: AppFonts.signora,
+                    fontSize: 20,
+                    fontFamily: AppFonts.sacramento,
                     fontWeight: FontWeight.w500,
                     align: TextAlign.left,
                     lineHeight: 1.5,

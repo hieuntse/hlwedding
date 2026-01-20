@@ -67,7 +67,7 @@ class ClosingSection extends StatelessComponent {
             ),
             [
               FlexPhoto(
-                imageUrl: 'images/gallery-17.webp',
+                imageUrl: 'images/gallery-31.webp',
                 aspectRatio: '2/3',
               ),
             ],
